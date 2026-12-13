@@ -1,4 +1,4 @@
-﻿package com.whatscheduler.app
+package com.whatscheduler.app
 
 import android.content.Context
 import com.google.gson.Gson

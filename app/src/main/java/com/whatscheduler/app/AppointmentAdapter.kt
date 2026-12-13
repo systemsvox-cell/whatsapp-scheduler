@@ -1,4 +1,4 @@
-﻿package com.whatscheduler.app
+package com.whatscheduler.app
 
 import android.view.LayoutInflater
 import android.view.View

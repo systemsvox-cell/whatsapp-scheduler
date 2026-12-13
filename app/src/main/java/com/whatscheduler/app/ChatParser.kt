@@ -1,4 +1,4 @@
-﻿package com.whatscheduler.app
+package com.whatscheduler.app
 
 import java.time.LocalDate
 import java.time.LocalDateTime

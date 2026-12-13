@@ -1,2 +1,2 @@
-﻿# Keep default
+# Keep default
 -keep class com.whatscheduler.app.** { *; }
